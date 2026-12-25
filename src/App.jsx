@@ -6,6 +6,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css";
 import "./index.css";
 import BackToTop from "./components/BackToTop/BackToTop.jsx";
+import ChatAssistant from "./components/ChatAssistant/ChatAssistant.jsx";
 
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop.jsx";
 import NoPage from "./pages/Nopage/NoPage.jsx";
@@ -259,6 +260,7 @@ function App() {
             </Routes>
             <Footer />
             <BackToTop />
+            <ChatAssistant />
         </HashRouter>
     );
 }
